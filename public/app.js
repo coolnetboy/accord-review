@@ -670,7 +670,7 @@ async function doAction(b){
     case 'copyright':
       openDialog('版权声明',`<section class="legal stack">
         <h3>合见 ACCORD</h3>
-        <p>© 2026 笃问(上海)信息技术有限责任公司</p>
+        <p>©powered by duduAsk</p>
         <p>个人和企业可免费使用、修改、部署和分发合见，包括用于商业项目。请保留原始版权声明、许可和界面及报告中的原有署名。你可以为自己的改动另行署名。</p>
         <p><a href="https://github.com/coolnetboy/accord-review/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">查看完整许可</a> · <a href="https://github.com/coolnetboy/accord-review/blob/main/THIRD_PARTY_NOTICES.md" target="_blank" rel="noopener noreferrer">第三方组件声明</a></p>
         <p>项目资料、客户反馈、截图、标识及第三方组件的权利归各自权利人所有。请在项目授权范围内使用和分享。</p>
