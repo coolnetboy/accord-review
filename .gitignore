@@ -1,0 +1,17 @@
+node_modules/
+.netlify/
+.env
+.env.*
+private/bootstrap.json
+private/feedback*.jpg
+*.log
+*.zip
+*.key
+*.pem
+*.pfx
+*.p12
+*.ppt*
+*.pdf
+.DS_Store
+Thumbs.db
+coverage/
