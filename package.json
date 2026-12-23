@@ -1,0 +1,26 @@
+{
+  "name": "accord-review",
+  "version": "2.4.0",
+  "description": "ACCORD brings screenshot feedback, fixes, retesting and client sign-off into one shared checklist.",
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "test": "node test.mjs",
+    "start": "node scripts/local.mjs",
+    "build": "node scripts/bundle.mjs && node scripts/check.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "11.1.15",
+    "lucide-react": "0.577.0",
+    "motion": "12.43.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "esbuild": "0.27.7"
+  }
+}
