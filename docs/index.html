@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>合见 ACCORD · 试一轮项目验收</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fc;color:#14254a;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}main,header,footer{max-width:1112px;margin:auto;padding:0 25px}header,footer,.line,nav,.actor,.stage,.bar{display:flex;align-items:center;justify-content:space-between;gap:14px}header{height:92px}nav{gap:24px}a,button{color:#3156d5;text-decoration:none;font:inherit;font-weight:600;cursor:pointer}button{background:white;border:1px solid #d8e1f7;border-radius:10px;padding:9px 15px;transition:transform .2s,box-shadow .2s}button:hover{transform:translateY(-2px);box-shadow:0 6px 18px #102f7118}a:hover{text-decoration:underline}.logo{display:flex;align-items:center;gap:12px;color:#162b54;line-height:1.25;letter-spacing:1px;font-size:22px}.logo span{font-size:12px;letter-spacing:2px}.logo small{display:block;font-weight:500;font-size:11px;letter-spacing:.3px;margin-top:3px}.logo svg{width:43px}.logo path{stroke-dasharray:58;animation:draw 1.2s ease both}@keyframes draw{from{stroke-dashoffset:58}to{stroke-dashoffset:0}}
+.intro{text-align:center;padding:44px 0 41px}h1{font-size:clamp(30px,4.5vw,54px);line-height:1.25;letter-spacing:-.045em;margin:12px 0}h1 em{font-style:normal;color:#3058e5}.intro p{margin:12px auto 0;color:#506387}small{font-size:13px;color:#617394}.tag{font-size:12px;letter-spacing:2px;color:#3156d5;font-weight:700}.desk{background:#fff;border-radius:23px;box-shadow:0 18px 54px #14254a0c;border:1px solid #dee5f2;overflow:hidden}.bar{padding:17px 28px;border-bottom:1px solid #e7ecf5}.stage{font-size:14px;color:#647391;gap:12px}.stage b{font-weight:550}.stage .now{color:#254fd4;font-weight:750}.stage .done{color:#087f69}.grid{display:grid;grid-template-columns:1.4fr 1fr}.left,.right{padding:30px 32px;min-width:0}.right{border-left:1px solid #e4e9f4;display:flex;flex-direction:column}h2{font-size:22px;margin:0}h3{margin:0;font-size:17px}p{margin:7px 0 15px}#state{font-size:13px;color:#2753ce;background:#eaf0ff;border-radius:30px;padding:4px 13px}.mock{background:#edf2fa;padding:22px;border-radius:14px;margin-top:18px}.mock .line{margin-bottom:17px}.rooms{display:grid;grid-template-columns:1fr 1fr;gap:15px}.room{border-radius:11px;background:white;padding:12px;position:relative;box-shadow:0 4px 16px #102f7108}.pic{height:92px;border-radius:6px;background:linear-gradient(140deg,#d6e5f9,#aec1eb);display:grid;place-items:center;margin-bottom:10px}.room:nth-child(2) .pic{background:linear-gradient(140deg,#c4efeb,#96cec7)}.room svg{width:85%;height:80px}.wrong{outline:2px solid #e85c42;outline-offset:3px}.wrong:after{position:absolute;content:"1";background:#e85c42;color:#fff;border-radius:50%;width:25px;height:25px;right:-13px;top:-14px;text-align:center;font-weight:750}.room strong{display:block}.hint{font-size:14px;color:#495f82;margin-top:15px}.actor{justify-content:start;font-weight:650}.actor i{background:#e9efff;color:#3156d5;border-radius:50%;width:36px;line-height:36px;text-align:center;font-style:normal}.right p{font-size:14px;color:#596c8c;margin-top:14px}textarea{font:inherit;font-size:15px;color:#243760;border:1px solid #cdd9f3;padding:12px;border-radius:9px;background:#fcfdff;width:100%;min-height:88px;resize:vertical}textarea:focus{outline:2px solid #9db5f9}#next{background:#3154d8;color:#fff;border:none;padding:13px 20px;width:100%;margin-top:16px}#next:disabled{opacity:.55;cursor:default}#log{margin-top:18px;font-size:13px;line-height:1.6;overflow-wrap:anywhere}#log div{border-left:2px solid #c3d1f9;padding-left:12px;margin-top:9px}#log b{display:block;color:#3657be}#reset{font-size:13px;padding:5px 12px}.out{margin:26px auto;text-align:center}.out a{margin:0 8px}.out small{display:block;margin-top:10px}footer{color:#687997;font-size:12px;margin-top:48px;padding-bottom:34px}.change{animation:fade .35s ease-out}@keyframes fade{from{opacity:.15;transform:translateY(5px)}}@media(max-width:760px){header,footer,main{padding:0 14px}header{height:75px}nav{gap:12px;font-size:14px}nav a:nth-child(2){display:none}.intro{padding:18px 0 23px}.intro p{font-size:14px}.grid{display:block}.left,.right{padding:18px}.right{border-left:none;border-top:1px solid #e4e9f4}.bar{padding:12px;gap:6px}.stage{font-size:12px;gap:5px}h2{font-size:18px}.mock{padding:14px}.pic,.room svg{height:63px}.room{padding:9px}.room strong{font-size:14px}.rooms{gap:13px}footer{display:block;text-align:center;padding-bottom:22px}.out{font-size:14px}.hint{margin:10px 0 0}#state{padding:3px 8px}.logo{font-size:19px;gap:8px}.logo svg{width:34px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<header>
+<div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#315aea"/><path d="M11 12h7M23 28h6M11 20l6 6 12-13" stroke="#fff" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></svg><b>合见 <span>ACCORD</span><small>designed by 笃问</small></b></div>
+<nav><a href="https://github.com/coolnetboy/accord-review">GitHub ↗</a><a href="https://github.com/coolnetboy/accord-review#deployment-settings">部署指南</a><a href="https://github.com/coolnetboy/accord-review#english">English</a></nav>
+</header>
+<main>
+<div class="intro"><span class="tag">互动演示 · 无需注册</span><h1>从「这里有问题」到<em>「验收通过」</em></h1><p>试着验收一个会议室预约页面。你会依次扮演客户和交付方，走完一轮修改与复验。</p></div>
+<section class="desk">
+<div class="bar"><div class="stage"><b>01 提出修改</b>→<b>02 发起复验</b>→<b>03 确认通过</b></div><button id="reset">重来</button></div>
+<div class="grid">
+<div class="left">
+<div class="line"><h2>按参会人数筛选</h2><span id="state"></span></div>
+<small>验收标准　8 人开会，只显示能坐下 8 人的会议室。</small>
+<div class="mock"><div class="line"><h3>可用会议室</h3><strong>参会人数　8 人</strong></div><div class="rooms" id="rooms"></div></div>
+<div class="hint" id="hint"></div>
+</div>
+<div class="right" id="step" aria-live="polite">
+<div class="actor"><i id="avatar"></i><span id="actor"></span></div>
+<p id="guide"></p>
+<textarea id="note" maxlength="240" aria-label="演示意见" placeholder="请输入演示意见"></textarea>
+<button id="next"></button>
+<div id="log"></div>
+</div>
+</div>
+</section>
+<div class="out"><a href="https://github.com/coolnetboy/accord-review#本地体验">试用完整版 →</a><a href="https://github.com/coolnetboy/accord-review#部署到-netlify">部署到 Netlify ↗</a><small>这是简化演示。输入只保留在当前页面，刷新即清空。请勿填写真实客户资料。</small></div>
+</main>
+<footer><span>© 2026 笃问(上海)信息技术有限责任公司 · powered by duduask</span><a href="mailto:coolnetboy@gmail.com">coolnetboy@gmail.com</a></footer>
+<script>
+const get=id=>document.getElementById(id)
+const story=[
+ ['待验收','甲方验收','发现红框里的问题了吗？保留示例意见，或改成你自己的说法。','选了 8 人，列表里还有 4 人会议室。请只显示能坐下 8 人的房间。','提交修改要求','红框标出了容量不足的房间。'],
+ ['待修改','交付方','现在由你交付。核对上一条反馈，写下这次改了什么。','已按人数过滤，容量不足的会议室已从结果中移除。','提交修复并发起复验','这是客户标注的原图。提交后，客户将看到修改后的结果。'],
+ ['待复验','甲方验收','再核对一次会议室容量。满足标准后，确认通过。','现在两个房间都能坐下 8 人，复验通过。','验收通过','修复后，列表只显示 8 人和 12 人会议室。'],
+ ['已通过','验收完成','这条反馈已经有了完整记录。完整版还支持在截图上批注、@ 同事、批量复验和导出报告。','','再体验一次','✓ 这项验收已完成，记录保留在本页。']
+]
+let step=0
+function room(title,n,bad){
+ const seats=Array.from({length:n},(_,i)=>'<rect x="'+(80-(n/2-1)*11+(i%(n/2))*22-8)+'" y="'+(i>=n/2?61:7)+'" width="16" height="12" rx="5" fill="#4266a0"/>').join('')
+ return '<div class="room '+(bad?'wrong':'')+'"><div class="pic"><svg viewBox="0 0 160 80" aria-hidden="true">'+seats+'<rect x="'+(80-n*5-8)+'" y="22" width="'+(n*10+16)+'" height="36" rx="11" fill="#fff"/><circle cx="80" cy="40" r="5" fill="#84b39e"/></svg></div><strong>'+title+' · '+n+' 人</strong><small>今天可用</small></div>'
+}
+function render(){
+ const [status,role,guide,note,action,hint]=story[step]
+ get('state').textContent=status
+ get('actor').textContent=role
+ get('avatar').textContent=step===3?'✓':role[0]
+ get('guide').textContent=guide
+ get('note').value=note
+ get('note').hidden=step===3
+ get('next').disabled=false
+ get('next').textContent=action
+ get('next').style.backgroundColor=step===2?'#087c66':''
+ get('hint').textContent=hint
+ get('rooms').innerHTML=room('青屿',8,false)+(step<2?room('白露',4,true):room('晴川',12,false))
+ document.querySelectorAll('.stage b').forEach((el,i)=>{el.className=step===i?'now':step>i?'done':''})
+ get('step').classList.remove('change')
+ requestAnimationFrame(()=>requestAnimationFrame(()=>get('step').classList.add('change')))
+}
+function reset(){step=0;get('log').replaceChildren();render()}
+get('reset').onclick=reset
+get('note').oninput=()=>{get('next').disabled=!get('note').value.trim()}
+get('next').onclick=()=>{
+ if(step===3)return reset()
+ if(!get('note').value.trim())return
+ const row=document.createElement('div'),b=document.createElement('b')
+ b.textContent=story[step][1]+' · '+['要求修改','发起复验','验收通过'][step]
+ row.append(b,document.createTextNode(get('note').value.trim()))
+ get('log').prepend(row)
+ step++;render()
+}
+render()
+</script>
+</html>
