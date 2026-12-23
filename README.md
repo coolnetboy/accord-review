@@ -10,13 +10,13 @@ Track a screenshot from the first comment to client sign-off. · v2.4.0 · desig
 
 ## 中文
 
-> 客户发来一张截图。“我选了 8 个人，怎么还推荐 4 人会议室？”
+> 客户发来一张截图。“首页的「开始免费试用」按钮，最后两个字怎么不见了？”
 >
 > 两天后，开发说“改好了”。接下来，要把哪个版本发给谁？对方验过了吗？
 
-**合见 ACCORD** 是给客户、开发人员和交付团队一起用的项目验收工具。点开这条反馈，就能看到客户圈出的房间、开发提交的修复说明、新版本链接，以及客户最后的验收结论。
+**合见 ACCORD** 是给客户、开发人员和交付团队一起用的项目验收工具。点开这条反馈，就能看到客户圈出的按钮、开发提交的修复说明、新版本链接，以及客户最后的验收结论。
 
-先试试[互动演示](https://coolnetboy.github.io/accord-review/)。用三次点击依次扮演客户、交付方，再切回客户，对照修改前后的两个房间。想拿自己的截图试试？[本地启动完整版](#本地体验)，粘贴一张图就能直接标注。
+先试试[互动演示](https://coolnetboy.github.io/accord-review/)。用三次点击依次扮演客户、交付方，再切回客户，对照修复前后的按钮，确认文字是否完整。右上角可切换中文和英文。想拿自己的截图试试？[本地启动完整版](#本地体验)，粘贴一张图就能直接标注。
 
 | 想做什么 | 在合见里怎么做 |
 | --- | --- |
@@ -67,13 +67,13 @@ npm start
 
 ## English
 
-> “I picked eight people. Why am I seeing a room for four?”
+> “Why is the text on the homepage’s “Start free trial” button cut off?”
 
 Two days later a developer says it’s fixed. Which build should the client check? Has anyone signed off yet?
 
 **ACCORD** keeps the marked-up screenshot, the fix, the build link and the client’s decision on one shared checklist item. It gives clients and delivery teams a record of each round of user acceptance testing (UAT).
 
-**[Try a review in three clicks](https://coolnetboy.github.io/accord-review/)** — request a change, submit a fix and check the updated rooms. The demo is in Chinese and requires no account. To annotate your own screenshots, [run the full app locally](#run-locally).
+**[Try a review in three clicks](https://coolnetboy.github.io/accord-review/?lang=en)** — flag the clipped button, submit a fix and compare the two versions before signing off. Switch between English and Chinese at any time. No account needed. To annotate your own screenshots, [run the full app locally](#run-locally).
 
 - **Show the issue.** Paste or drop a screenshot, then add arrows, boxes, freehand marks or movable text. Text-only feedback works too.
 - **Coordinate fixes.** Assign or claim work, quote a reply, mention a teammate with @, or send a reminder to fix or review an item.
@@ -136,4 +136,4 @@ Authentication and storage require the server functions. Deploy the full reposit
 
 [Netlify 函数环境变量 / Function environment variables](https://docs.netlify.com/build/functions/environment-variables/)
 
-© 2026 笃问(上海)信息技术有限责任公司 · powered by duduask
+©powered by duduAsk
