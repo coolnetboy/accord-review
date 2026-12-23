@@ -1,14 +1,22 @@
 # 合见 ACCORD
 
-**项目验收与协作平台 · User acceptance testing and client sign-off**
+**一张截图，跟到客户点「验收通过」。**
 
-v2.4.0 · designed by 笃问
+Track a screenshot from the first comment to client sign-off. · v2.4.0 · designed by 笃问
+
+**[▶ 免注册体验一轮验收 · Try the interactive demo](https://coolnetboy.github.io/accord-review/)**　·　[下载源码 ZIP](https://github.com/coolnetboy/accord-review/archive/refs/heads/main.zip)
 
 [中文](#中文) · [English](#english) · [部署配置 / Deployment settings](#deployment-settings) · [许可 / License](LICENSE) · [联系 / Contact](mailto:coolnetboy@gmail.com)
 
 ## 中文
 
-合见让客户、开发人员和交付团队在同一张验收清单上工作。客户在截图上圈出问题，开发人员把修复说明和新版本链接贴回原条目，客户复验后确认通过。每一轮的截图、讨论和结论都能在原处查到。
+> 客户发来一张截图。“我选了 8 个人，怎么还推荐 4 人会议室？”
+>
+> 两天后，开发说“改好了”。接下来，要把哪个版本发给谁？对方验过了吗？
+
+**合见 ACCORD** 是给客户、开发人员和交付团队一起用的项目验收工具。点开这条反馈，就能看到客户圈出的房间、开发提交的修复说明、新版本链接，以及客户最后的验收结论。
+
+先试试[互动演示](https://coolnetboy.github.io/accord-review/)。用三次点击依次扮演客户、交付方，再切回客户，对照修改前后的两个房间。想拿自己的截图试试？[本地启动完整版](#本地体验)，粘贴一张图就能直接标注。
 
 | 想做什么 | 在合见里怎么做 |
 | --- | --- |
@@ -19,7 +27,7 @@ v2.4.0 · designed by 笃问
 
 ### 本地体验
 
-安装 **Node.js 22.13.0 或更高版本**及 npm。在源码根目录运行下方命令。
+安装 **Node.js 22.13.0 或更高版本**及 npm。[下载并解压源码](https://github.com/coolnetboy/accord-review/archive/refs/heads/main.zip)，在源码根目录运行下方命令。
 
 ```sh
 npm ci
@@ -59,7 +67,13 @@ npm start
 
 ## English
 
-ACCORD gives clients, developers and delivery teams a shared checklist for user acceptance testing (UAT). A reviewer can mark a problem on a screenshot, a developer can post a fix and a build link on the same item, and the reviewer can sign off after retesting. Each item keeps its screenshots, discussion and decisions together across releases.
+> “I picked eight people. Why am I seeing a room for four?”
+
+Two days later a developer says it’s fixed. Which build should the client check? Has anyone signed off yet?
+
+**ACCORD** keeps the marked-up screenshot, the fix, the build link and the client’s decision on one shared checklist item. It gives clients and delivery teams a record of each round of user acceptance testing (UAT).
+
+**[Try a review in three clicks](https://coolnetboy.github.io/accord-review/)** — request a change, submit a fix and check the updated rooms. The demo is in Chinese and requires no account. To annotate your own screenshots, [run the full app locally](#run-locally).
 
 - **Show the issue.** Paste or drop a screenshot, then add arrows, boxes, freehand marks or movable text. Text-only feedback works too.
 - **Coordinate fixes.** Assign or claim work, quote a reply, mention a teammate with @, or send a reminder to fix or review an item.
